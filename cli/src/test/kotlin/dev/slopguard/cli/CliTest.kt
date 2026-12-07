@@ -96,7 +96,7 @@ class CliTest {
         val dir = sampleProject()
         val r = run("analyze", "--path", dir.absolutePath, "--no-coverage", "--quiet")
         assertEquals(0, r.code)
-        assertContains(r.out, "slopguard-kotlin 0.2.0")
+        assertContains(r.out, "slopguard-kotlin 0.2.0-lqmmpl.1")
         assertContains(r.out, "coverage: unavailable")
         dir.deleteRecursively()
     }

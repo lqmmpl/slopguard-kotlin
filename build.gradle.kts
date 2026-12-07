@@ -7,7 +7,7 @@ plugins {
 
 allprojects {
     group = "dev.slopguard"
-    version = "0.2.0"
+    version = "0.2.0-lqmmpl.1"
 
     repositories {
         mavenCentral()

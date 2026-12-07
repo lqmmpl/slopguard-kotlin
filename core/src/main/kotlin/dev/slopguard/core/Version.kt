@@ -3,7 +3,7 @@ package dev.slopguard.core
 /** Build-stamped identity, shared across the slopguard sibling ports. */
 object Version {
     const val TOOL_NAME: String = "slopguard-kotlin"
-    const val VERSION: String = "0.2.0"
+    const val VERSION: String = "0.2.0-lqmmpl.1"
 
     /**
      * JSON schema version. Shared with slopguard-go, slopguard-swift and

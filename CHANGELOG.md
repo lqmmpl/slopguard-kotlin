@@ -6,6 +6,12 @@ semantic versioning.
 
 ## [Unreleased]
 
+## [0.2.0-lqmmpl.1] — 2026-12-07
+
+Unofficial pre-release from the [lqmmpl/slopguard-kotlin](https://github.com/lqmmpl/slopguard-kotlin)
+fork of [JeevanThandi/slopguard-kotlin](https://github.com/JeevanThandi/slopguard-kotlin).
+Not an upstream release.
+
 ### Changed
 - Builds and runs on JDK 17 through 25. CI tests JDK 17 and 25.
 - Upgraded the toolchain: Gradle 8.10.2 → 9.9.3, Kotlin 1.9.24 → 2.5.0
@@ -124,6 +130,7 @@ slopguard-typescript and slopguard-go.
 - One third-party runtime dependency (`kotlin-compiler-embeddable`, as a parser);
   no network, no telemetry, no source mutation.
 
-[Unreleased]: https://github.com/JeevanThandi/slopguard-kotlin/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/lqmmpl/slopguard-kotlin/compare/v0.2.0-lqmmpl.1...HEAD
+[0.2.0-lqmmpl.1]: https://github.com/lqmmpl/slopguard-kotlin/releases/tag/v0.2.0-lqmmpl.1
 [0.2.0]: https://github.com/JeevanThandi/slopguard-kotlin/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/JeevanThandi/slopguard-kotlin/releases/tag/v0.1.0
